@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow error template from search indexing
+Disallow: /404.html
+
+# Sitemap location
+Sitemap: https://adystoragewebsite.z36.web.core.windows.net/sitemap.xml
